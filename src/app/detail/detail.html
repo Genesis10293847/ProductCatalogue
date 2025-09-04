@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<body>
+    <br>
+<table style="margin:auto;">
+    <div *ngIf = "product">
+        <div class="card" style="width: 400px; padding: 10px 30px;">
+            <div class="card-body">
+                <table style="font-size: 15pt;">
+                    <tr>
+                        <th class="card-title h2">{{product.name}}</th>
+                    </tr>
+                    <tr><br></tr>
+                    <tr>
+                        <td class="card-title">Price: {{product.price}}</td>
+                    </tr>
+                    <tr>
+                        <td class="card-title">Location: {{product.location}}</td>
+                    </tr>
+                    <tr>
+                        <td class="card-title">Availability: {{product.availability}}</td>
+                    </tr>
+                    <tr>
+                        <td class="card-title">Display: {{product.display}}</td>
+                    </tr>
+                    <tr>
+                        <td class="card-title">Storage: {{product.storage}}</td>
+                    </tr>
+                    <tr>
+                        <td class="card-title">Rear Camera: {{product.rearCamera}}</td>
+                    </tr>
+                    <tr>
+                        <td class="card-title">Front Camera: {{product.frontCamera}}</td>
+                    </tr>
+                    <tr>
+                        <td class="card-title">OS: {{product.os}}</td>
+                    </tr>
+                    <tr>
+                        <td class="card-title">Battery: {{product.battery}}</td>
+                    </tr>
+                    <tr><br></tr>
+                    <tr>
+                        <a routerLink = "/products" class="h3 text-decoration-none"><i class="bi bi-arrow-up-left-square"></i> Go Back</a>
+                    </tr>
+                </table>
+            </div>
+        </div>
+    </div>
+</table>
+</body>

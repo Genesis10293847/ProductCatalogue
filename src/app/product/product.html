@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<body>
+<table class="table">
+  <thead>
+    <tr>
+      <th scope="col" class="text-bg-danger text-white">#</th>
+      <th scope="col" class="text-bg-warning text-white">Name</th>
+      <th scope="col" class="text-bg-info text-white">Price</th>
+      <th scope="col" class="text-bg-danger text-white">Location</th>
+      <th scope="col" class="text-bg-warning text-white">Availability</th>
+      <th scope="col" class="text-bg-info text-white">More info</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr *ngFor = "let product of product; let i = index;">
+      <th scope="row" class="text-danger">{{product.id}}</th>
+      <td>{{product.name}}</td>
+      <td>{{product.price}}</td>
+      <td>{{product.location}}</td>
+      <td>{{product.availability}}</td>
+      <td><a [routerLink] = "['/details',product.id]" class="text-info text-decoration-none fw-bolder">View Details</a></td>
+    </tr>    
+  </tbody>
+</table>
+</body>
